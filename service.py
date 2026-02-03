@@ -9,7 +9,7 @@ class VehiculoService:
     def registrar_vehiculo(self, data):
 
         if len(data.placa) < 4 or data.placa[3] != '-':
-            raise HTTPException(status_code=400, detail="La placa debe tener un guion en la 4ta posición")
+            raise HTTPException(status_code=400, detail="La placa debe tener un guion en la 4ta posicion asi como se indica en el cuadro de texto")
 
 
         impuesto_base = data.valor_comercial * 0.025

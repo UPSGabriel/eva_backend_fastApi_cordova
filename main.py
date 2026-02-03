@@ -1,7 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from schemas import VehiculoRequest, VehiculoResponse
-from schemas import VehiculoRequest, VehiculoResponse
 from service import VehiculoService
 from typing import List
 
@@ -30,4 +29,3 @@ def crear_vehiculo(vehiculo: VehiculoRequest):
 def obtener_vehiculos():
     return servicio.listar_vehiculos()
 
-# Ejecutar con: uvicorn main:app --reload
